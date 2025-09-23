@@ -1,5 +1,5 @@
 # Live Link
-[Live Link](https://nzs-react-router.netlify.app/)
+[Click here for the live link](https://my-react-router-nzs.netlify.app/)
 
 
 # React + Vite
