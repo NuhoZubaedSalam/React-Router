@@ -1,7 +1,7 @@
 import React from 'react';
-import { Header } from '../../components/shared'
+import Header from '../components/shared/Header/header';
 import { Outlet } from 'react-router-dom';
-import Footer from '../../components/shared/Footer/footer';
+import Footer from '../components/shared/Footer/footer';
 
 const Main = () => {
     return (

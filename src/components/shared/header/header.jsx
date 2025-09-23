@@ -1,20 +1,21 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const menuOptions = (
     <>
       <li>
-        <a className="text-lg" >Store</a>
+        <Link to="/shop" className="text-[15px] min-[500px]:text-lg" >Shop</Link>
       </li>
       <li>
-        <a className="text-lg">Services</a>
+        <Link className="text-[15px] min-[500px]:text-lg">Services</Link>
       </li>
       <li>
-        <a className="text-lg">About us</a>
+        <a className="text-[15px] min-[500px]:text-lg">About us</a>
       </li>
       <li>
-        <a className="text-lg">Contacts</a>
+        <a className="text-[15px] min-[500px]:text-lg">Contacts</a>
       </li>
     </>
   );
@@ -33,7 +34,7 @@ const Header = () => {
             {menuOptions}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl md:text-2xl">daisyUI</a>
+        <Link to="/home" className="btn btn-ghost text-xl md:text-2xl">daisyUI</Link>
       </div>
 
       {/* Desktop navbar */}
